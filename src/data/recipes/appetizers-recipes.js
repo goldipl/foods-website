@@ -18,6 +18,7 @@ import SalatkazMango from "./../../../public/img/recipes/appetizers/017_salatka_
 import letnieHotDogi from "./../../../public/img/recipes/appetizers/018_hot_dogi.jpg";
 import bruschettaPomidorki from "./../../../public/img/recipes/appetizers/019_bruschetta_z_pomidorami.jpg";
 import domowaGranola from "./../../../public/img/recipes/appetizers/020_domowa_granola.jpg";
+import bezglPrzekaskinaDomowke from "./../../../public/img/recipes/appetizers/021_bezglutenowe_przekaski_na_domowke.jpg";
 
 export const appetizersRecipesData = [
     {
@@ -239,5 +240,16 @@ export const appetizersRecipesData = [
         labelClass: "appetizer-label",
         description: 
             "Domowa bezglutenowa granola 🥣 z orzechami, wiórkami koksowymi, pestkami dyni, nasionami chia, syropem z agawy, masłem orzechowym, gorzką czekoladą i rodzynkami",
+    },
+    {
+        id: 21,
+        href: "https://www.instagram.com/p/Dgnhet5k2nx/?img_index=1",
+        imgSrc: bezglPrzekaskinaDomowke,
+        altText: "Bezglutenowe przekąski na domówkę - muffinki sushi z łososiem i wersja wege z batatem, sałatka z kurczakiem i makaronem, pizza i wiele innych",
+        tags: ["przystawka"],
+        label: "Przystawka",
+        labelClass: "appetizer-label",
+        description: 
+            "Bezglutenowe przekąski na domówkę - muffinki sushi z łososiem i wersja wege z batatem, sałatka z kurczakiem i makaronem, pizza i wiele innych",
     },
   ];
