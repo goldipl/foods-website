@@ -46,6 +46,7 @@ import deserChatka from "./../../../public/img/recipes/desserts/045_deser_chatka
 import deserPucharkowy from "./../../../public/img/recipes/desserts/046_pucharkowy_deser_w_5_minut.jpg";
 import drozdzowkiBialyMak from "./../../../public/img/recipes/desserts/047_drozdzowki_z_bialym_makiem.jpg";
 import ciastkaJezyki from "./../../../public/img/recipes/desserts/048_ciastka_jezyki.jpg";
+import francuskieZJablkiem from "./../../../public/img/recipes/desserts/049_francuskie_bezglutenowe_z_jablkiem.jpg";
 
 export const dessertsRecipesData = [
     {
@@ -575,5 +576,16 @@ export const dessertsRecipesData = [
       labelClass: "dessert-label",
       description:
         "Ciastka jeżyki 🍪🦔 - bez glutenu i bez nabiału",
+    },
+    {
+      id: 49,
+      href: "https://www.instagram.com/p/DgvRtQkkSsh/?img_index=1",
+      imgSrc: francuskieZJablkiem,
+      altText: "Ciastka francuskie bezglutenowe z jabłkiem",
+      tags: ["deser", "ciastka", "jabłka"],
+      label: "Deser",
+      labelClass: "dessert-label",
+      description:
+        "Ciastka francuskie bezglutenowe z jabłkiem",
     },
 ];
