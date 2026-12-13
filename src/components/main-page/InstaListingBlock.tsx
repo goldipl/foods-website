@@ -1,5 +1,6 @@
 import React from "react";
 import ExportedImage from "next-image-export-optimizer";
+import { homeListingCardImageSizes } from "@/utils/imageSizes";
 import type { StaticImageData } from "next/image";
 import Link from "next/link";
 import { FaInstagram } from "react-icons/fa6";
@@ -71,6 +72,7 @@ const InstaListingBlock: React.FC<InstaListingBlockProps> = ({
                 width={400}
                 height={500}
                 loading="lazy"
+                sizes={homeListingCardImageSizes(index)}
               />
             </div>
             <div className="listing-v1-slot__text">

@@ -5,6 +5,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node -e \"require('fs').rmSync('out', { recursive: true, force: true })\"",
     "build": "next build && next-image-export-optimizer",
     "export": "next export",
     "start": "next start",

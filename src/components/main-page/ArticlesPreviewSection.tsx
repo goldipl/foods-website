@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ExportedImage from "next-image-export-optimizer";
+import { ARTICLE_PREVIEW_CARD_IMAGE_SIZES } from "@/utils/imageSizes";
 import { HiArrowRight } from "react-icons/hi2";
 import { articlesData } from "@/data/articles/articles";
 import SectionHeader from "@/components/common/SectionHeader";
@@ -33,6 +34,7 @@ const ArticlesPreviewSection = () => {
                     width={420}
                     height={280}
                     loading="lazy"
+                    sizes={ARTICLE_PREVIEW_CARD_IMAGE_SIZES}
                   />
                   <span className="article-card__category">
                     {article.category}

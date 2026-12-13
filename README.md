@@ -169,11 +169,11 @@ http://localhost:3000
 npm run build
 ```
 
-The build runs `next build` (static export to `out/`) and then `next-image-export-optimizer`, which converts every JPG/PNG (statically imported images and images in `public/img`) into resized WebP variants. The `<ExportedImage />` component serves them via `srcset`, so the browser downloads only the size it needs. Generated files land in `nextImageExportOptimizer/` folders (git-ignored) and are cached by hash, so only new or changed images are processed on later builds. The first build takes several minutes.
+The build runs `next build` (static export to `out/`) and then `next-image-export-optimizer`, which converts every JPG/PNG (statically imported images and images in `public/img`) into WebP variants at four widths, 1920, 1080, 650 and 256 px (never upscaled), plus a 10 px blur placeholder. The widths are set by `images.deviceSizes` and `images.imageSizes` in `next.config.mjs`. The `<ExportedImage />` component serves them via `srcset`, so the browser downloads only the size it needs. Generated files land in `nextImageExportOptimizer/` folders (git-ignored) and are cached by hash, so only new or changed images are processed on later builds. The first build takes several minutes.
 
 In `npm run dev` the WebP variants may not exist yet; the component then falls back to the original image automatically.
 
-Use `ExportedImage` from `next-image-export-optimizer` instead of `next/image` for new images.
+Use `ExportedImage` from `next-image-export-optimizer` instead of `next/image` for new images. When the image's rendered width depends on the screen, pass a `sizes` prop that matches its CSS (shared values live in `src/utils/imageSizes.ts`), otherwise the browser picks the variant from the `width` prop and often downloads a larger file than it needs.
 
 ### Production server
 

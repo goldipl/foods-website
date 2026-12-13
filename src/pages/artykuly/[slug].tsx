@@ -39,7 +39,14 @@ const ArticleInstagramLink = ({
   >
     <div className="article-instagram-link__inner">
       <div className="article-instagram-link__image">
-        <ExportedImage src={image} alt={caption} width={120} height={120} priority />
+        <ExportedImage
+          src={image}
+          alt={caption}
+          width={120}
+          height={120}
+          sizes="(max-width: 760px) calc(100vw - 64px), 120px"
+          priority
+        />
       </div>
       <div className="article-instagram-link__content">
         <svg
@@ -84,6 +91,7 @@ const ArticleGallery = ({
             alt={`Zdjęcie galerii ${index + 1}`}
             width={480}
             height={320}
+            sizes="(max-width: 1100px) 25vw, 190px"
             priority={index === 0}
           />
           {index === 3 && images.length > 4 ? (
@@ -155,6 +163,7 @@ const ArticleDetailPage = ({ article }: ArticlePageProps) => {
               alt={article.title}
               width={1400}
               height={700}
+              sizes="(max-width: 1280px) 100vw, 1240px"
               priority
             />
             <div className="article-hero__overlay">
@@ -235,6 +244,7 @@ const ArticleDetailPage = ({ article }: ArticlePageProps) => {
                       alt={`Zdjęcie ${galleryState.index + 1} z galerii`}
                       width={1200}
                       height={800}
+                      sizes="(max-width: 1168px) 100vw, 1120px"
                       priority
                     />
                   </div>

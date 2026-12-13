@@ -2,6 +2,7 @@ import "@/sass/main.scss";
 import { useMemo, useState } from "react";
 import Head from "next/head";
 import ExportedImage from "next-image-export-optimizer";
+import { PAGE_HERO_ART_IMAGE_SIZES } from "@/utils/imageSizes";
 import Link from "next/link";
 import {
   HiArrowRight,
@@ -114,7 +115,7 @@ const ProductsPage = () => {
                     alt=""
                     fill
                     priority
-                    sizes="(max-width: 760px) 80vw, 36vw"
+                    sizes={PAGE_HERO_ART_IMAGE_SIZES}
                   />
                 </div>
                 <div className="products-page__art-chip products-page__art-chip--top">
@@ -210,6 +211,7 @@ const ProductsPage = () => {
                         width={480}
                         height={360}
                         loading="lazy"
+                        sizes="(max-width: 480px) 42vw, (max-width: 900px) 50vw, (max-width: 1330px) 33vw, 420px"
                       />
                       <span className="products-page__card-label">
                         {product.labelShop || product.label}

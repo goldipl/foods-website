@@ -67,6 +67,7 @@ const MapSection = () => {
               alt="Mapa restauracji i miejsc gluten free"
               width={856}
               height={506}
+              sizes="(max-width: 992px) 100vw, 580px"
             />
             <span className="home-map__zoom" aria-hidden="true">
               <TfiZoomIn />

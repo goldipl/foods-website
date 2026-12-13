@@ -3,6 +3,10 @@ import { useMemo, useState } from "react";
 import Head from "next/head";
 import Link from "next/link";
 import ExportedImage from "next-image-export-optimizer";
+import {
+  ARTICLE_CARD_IMAGE_SIZES,
+  PAGE_HERO_ART_IMAGE_SIZES,
+} from "@/utils/imageSizes";
 import { HiArrowRight, HiBookOpen, HiSparkles } from "react-icons/hi2";
 import Topbar from "@/components/common/Topbar";
 import Header from "@/components/common/Header";
@@ -99,7 +103,7 @@ const ArticlesPage = () => {
                     alt=""
                     fill
                     priority
-                    sizes="(max-width: 760px) 80vw, 36vw"
+                    sizes={PAGE_HERO_ART_IMAGE_SIZES}
                   />
                 </div>
                 <div className="articles-page__art-chip articles-page__art-chip--top">
@@ -141,6 +145,7 @@ const ArticlesPage = () => {
                       width={420}
                       height={280}
                       loading="lazy"
+                      sizes={ARTICLE_CARD_IMAGE_SIZES}
                     />
                     <span className="article-card__category">
                       {article.category}

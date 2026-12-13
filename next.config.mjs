@@ -7,9 +7,15 @@ const nextConfig = {
     // Images are optimized at build time by next-image-export-optimizer
     // (see the "build" script), which writes resized WebP variants that the
     // <ExportedImage /> component loads via srcset.
+    // The optimizer generates exactly one variant per width listed below
+    // (imageSizes + deviceSizes) plus a 10px blur placeholder, so keep the
+    // list short: 256 (thumbnails), 650 (cards), 1080 and 1920 (large/hero).
+    // When an image is rendered at a responsive width, give <ExportedImage />
+    // a `sizes` prop that matches it, so the browser picks the smallest
+    // variant that is still sharp on its screen.
     loader: 'custom',
-    imageSizes: [64, 128, 256, 384],
-    deviceSizes: [640, 828, 1080, 1200, 1920],
+    imageSizes: [256],
+    deviceSizes: [650, 1080, 1920],
   },
   transpilePackages: ['next-image-export-optimizer'],
   env: {

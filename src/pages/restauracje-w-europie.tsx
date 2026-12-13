@@ -2,6 +2,7 @@ import "@/sass/main.scss";
 import { useMemo, useState } from "react";
 import Head from "next/head";
 import ExportedImage from "next-image-export-optimizer";
+import { LISTING_CARD_IMAGE_SIZES } from "@/utils/imageSizes";
 import Link from "next/link";
 import { CiInstagram } from "react-icons/ci";
 import { europeanRestaurantsData } from "@/data/restaurants/european-restaurants";
@@ -130,6 +131,7 @@ const EuropeanRestaurantsData = () => {
                     width={400}
                     height={500}
                     loading="lazy"
+                    sizes={LISTING_CARD_IMAGE_SIZES}
                   />
                 </div>
                 <div className="listing-v1-slot__text">

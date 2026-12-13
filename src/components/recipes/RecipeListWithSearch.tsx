@@ -1,5 +1,6 @@
 import React, { useMemo, useState, useEffect, useRef } from "react";
 import ExportedImage from "next-image-export-optimizer";
+import { LISTING_CARD_IMAGE_SIZES } from "@/utils/imageSizes";
 import Link from "next/link";
 import { CiInstagram } from "react-icons/ci";
 
@@ -219,6 +220,7 @@ const RecipeListWithSearch: React.FC<Props> = ({ data, listId }) => {
                 width={400}
                 height={500}
                 loading="lazy"
+                sizes={LISTING_CARD_IMAGE_SIZES}
               />
             </div>
             <div className="listing-v1-slot__text">
