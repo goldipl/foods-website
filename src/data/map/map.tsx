@@ -731,7 +731,7 @@ export const MarkerData = [
   },
   {
     id: 75,
-    name: "Patila Döner Kebap,",
+    name: "Patila Döner Kebap",
     addressLine1: "ul. Magiczna 18,",
     addressLine2: "03-289 Warszawa",
     country: "Polska",
