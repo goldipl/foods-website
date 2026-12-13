@@ -729,4 +729,14 @@ export const MarkerData = [
     link: "https://www.instagram.com/p/Df_x1N5EegB/?img_index=1",
     position: [55.710958160241454, 12.57815792132556] as [number, number],
   },
+  {
+    id: 75,
+    name: "Patila Döner Kebap,",
+    addressLine1: "ul. Magiczna 18,",
+    addressLine2: "03-289 Warszawa",
+    country: "Polska",
+    city: "Warszawa",
+    link: "https://www.instagram.com/p/Dg4YGglCFLE/?img_index=1",
+    position: [52.31447723327941, 21.061638584539192] as [number, number],
+  },
 ];

@@ -38,6 +38,7 @@ import bezLukruCukruJagodzianki from "./../../../public/img/restaurants/poland/0
 import madMochiDonutsLodz from "./../../../public/img/restaurants/poland/040_mad_mochi_donuts_lodz.jpg";
 import ciachoBezCukruBielskoBiala from "./../../../public/img/restaurants/poland/041_ciacho_bez_cukru_bielskobiala.jpg";
 import wolnaPiekarniaKrakow from "./../../../public/img/restaurants/poland/042_wolna_piekarnia_krakow.jpg";
+import patilaDonerKebapMagiczna from "./../../../public/img/restaurants/poland/043_patila_doner_kebap_magiczna.jpg";
 
 export const polishRestaurantsData = [
     {
@@ -439,5 +440,15 @@ export const polishRestaurantsData = [
       labelClass: "poland-label",
       description:
         "WOLNA - piekarnia bezglutenowa, ul. Szlak 11, 31-161 Kraków",
+    },
+    {
+      id: 43,
+      href: "https://www.instagram.com/p/Dg4YGglCFLE/?img_index=1",
+      imgSrc: patilaDonerKebapMagiczna,
+      altText: "Patila Döner Kebap, ul. Magiczna 18, 03-289 Warszawa",
+      label: "Warszawa",
+      labelClass: "poland-label",
+      description:
+        "Patila Döner Kebap, ul. Magiczna 18, 03-289 Warszawa",
     },
   ];
