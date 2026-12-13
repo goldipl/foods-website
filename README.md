@@ -169,7 +169,7 @@ http://localhost:3000
 npm run build
 ```
 
-The build runs `next build` (static export to `out/`) and then `next-image-export-optimizer`, which converts every JPG/PNG (statically imported images and images in `public/img`) into WebP variants at four widths, 1920, 1080, 650 and 256 px (never upscaled), plus a 10 px blur placeholder. The widths are set by `images.deviceSizes` and `images.imageSizes` in `next.config.mjs`. The `<ExportedImage />` component serves them via `srcset`, so the browser downloads only the size it needs. Generated files land in `nextImageExportOptimizer/` folders (git-ignored) and are cached by hash, so only new or changed images are processed on later builds. The first build takes several minutes.
+The build runs `next build` (static export to `out/`) and then `next-image-export-optimizer`, which converts every JPG/PNG (statically imported images and images in `public/img`) into WebP variants at three widths, 1080, 650 and 256 px (never upscaled), plus a 10 px blur placeholder. 1080 px is the largest variant, also for full-width hero images. The widths are set by `images.deviceSizes` and `images.imageSizes` in `next.config.mjs`. The `<ExportedImage />` component serves them via `srcset`, so the browser downloads only the size it needs. Generated files land in `nextImageExportOptimizer/` folders (git-ignored) and are cached by hash, so only new or changed images are processed on later builds. The first build takes several minutes.
 
 In `npm run dev` the WebP variants may not exist yet; the component then falls back to the original image automatically.
 
