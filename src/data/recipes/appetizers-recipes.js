@@ -19,7 +19,7 @@ import letnieHotDogi from "./../../../public/img/recipes/appetizers/018_hot_dogi
 import bruschettaPomidorki from "./../../../public/img/recipes/appetizers/019_bruschetta_z_pomidorami.jpg";
 import domowaGranola from "./../../../public/img/recipes/appetizers/020_domowa_granola.jpg";
 import bezglPrzekaskinaDomowke from "./../../../public/img/recipes/appetizers/021_bezglutenowe_przekaski_na_domowke.jpg";
-import salatkaPieczonyRyz from "./../../../public/img/recipes/appetizers/022_salatka_z_pieczonym_ryzem.jpg";
+import salatkaPieczonyRyz02 from "./../../../public/img/recipes/appetizers/022_salatka_z_pieczonym_ryzem.jpg";
 
 export const appetizersRecipesData = [
     {
@@ -256,7 +256,7 @@ export const appetizersRecipesData = [
     {
         id: 22,
         href: "https://www.instagram.com/p/Dg8APApEREV/?img_index=1",
-        imgSrc: salatkaPieczonyRyz,
+        imgSrc: salatkaPieczonyRyz02,
         altText: "Sałatka z pieczonym ryżem, kurczakiem i edamame",
         tags: ["przystawka", "sałatka", "ryż", "kurczak"],
         label: "Przystawka",
