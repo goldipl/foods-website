@@ -739,4 +739,14 @@ export const MarkerData = [
     link: "https://www.instagram.com/p/Dg4YGglCFLE/?img_index=1",
     position: [52.31447723327941, 21.061638584539192] as [number, number],
   },
+  {
+    id: 76,
+    name: "Privø | Bergamo",
+    addressLine1: "Via C. Baioni, 5,",
+    addressLine2: "24123 Bergamo BG, Włochy",
+    country: "Włochy",
+    city: "Bergamo",
+    link: "https://www.instagram.com/p/DhGBrYTEYfn/?img_index=1",
+    position: [45.70674839250403, 9.677436322294087] as [number, number],
+  },
 ];

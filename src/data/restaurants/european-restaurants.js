@@ -19,6 +19,7 @@ import rosemaryterraesapori from "./../../../public/img/restaurants/europe/018_r
 import kopenhagaCz1 from "./../../../public/img/restaurants/europe/019_kopenhaga_cz1.jpg";
 import kopenhagaCz2 from "./../../../public/img/restaurants/europe/020_kopenhaga_cz2.jpg";
 import kopenhagaCz3 from "./../../../public/img/restaurants/europe/021_kopenhaga_cz3.jpg";
+import privoBergamo from "./../../../public/img/restaurants/europe/022_privo_bergamo.jpg";
 
 export const  europeanRestaurantsData = [
     {
@@ -230,5 +231,15 @@ export const  europeanRestaurantsData = [
       labelClass: "europe-label",
       description:
         "Be Gluten Free | Pastry & Cafe - Bezglutenowa Kopenhaga cz. 3, Dania",
+    },
+    {
+      id: 22,
+      href: "https://www.instagram.com/p/DhGBrYTEYfn/?img_index=1",
+      imgSrc: privoBergamo,
+      altText: "Privø | Bergamo | Via C. Baioni, 5, 24123 Bergamo BG, Włochy",
+      label: "Bergamo",
+      labelClass: "europe-label",
+      description:
+        "Privø | Bergamo | Via C. Baioni, 5, 24123 Bergamo BG, Włochy",
     },
   ];
