@@ -47,6 +47,7 @@ import deserPucharkowy from "./../../../public/img/recipes/desserts/046_pucharko
 import drozdzowkiBialyMak from "./../../../public/img/recipes/desserts/047_drozdzowki_z_bialym_makiem.jpg";
 import ciastkaJezyki from "./../../../public/img/recipes/desserts/048_ciastka_jezyki.jpg";
 import francuskieZJablkiem from "./../../../public/img/recipes/desserts/049_francuskie_bezglutenowe_z_jablkiem.jpg";
+import slodkosciFerreroRocher from "./../../../public/img/recipes/desserts/050_slodkosci_ferrero_rocher.jpg";
 
 export const dessertsRecipesData = [
     {
@@ -587,5 +588,16 @@ export const dessertsRecipesData = [
       labelClass: "dessert-label",
       description:
         "Ciastka francuskie bezglutenowe z jabłkiem",
+    },
+    {
+      id: 50,
+      href: "https://www.instagram.com/p/DhHxm5WogRd/",
+      imgSrc: slodkosciFerreroRocher,
+      altText: "Bezglutenowe słodkości w stylu Ferrero Rocher",
+      tags: ["deser", "czekolada"],
+      label: "Deser",
+      labelClass: "dessert-label",
+      description:
+        "Bezglutenowe słodkości w stylu Ferrero Rocher",
     },
 ];
