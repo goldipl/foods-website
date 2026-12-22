@@ -48,6 +48,7 @@ import drozdzowkiBialyMak from "./../../../public/img/recipes/desserts/047_drozd
 import ciastkaJezyki from "./../../../public/img/recipes/desserts/048_ciastka_jezyki.jpg";
 import francuskieZJablkiem from "./../../../public/img/recipes/desserts/049_francuskie_bezglutenowe_z_jablkiem.jpg";
 import slodkosciFerreroRocher from "./../../../public/img/recipes/desserts/050_slodkosci_ferrero_rocher.jpg";
+import deserSzyszki from "./../../../public/img/recipes/desserts/051_deser_szyszki.jpg";
 
 export const dessertsRecipesData = [
     {
@@ -599,5 +600,16 @@ export const dessertsRecipesData = [
       labelClass: "dessert-label",
       description:
         "Bezglutenowe słodkości w stylu Ferrero Rocher",
+    },
+    {
+      id: 51,
+      href: "https://www.instagram.com/p/DhM-uimxI2T/",
+      imgSrc: deserSzyszki,
+      altText: "Szyszki do schrupania - bez glutenu i bez nabiału",
+      tags: ["deser", "czekolada"],
+      label: "Deser",
+      labelClass: "dessert-label",
+      description:
+        "Szyszki do schrupania - bez glutenu i bez nabiału",
     },
 ];
